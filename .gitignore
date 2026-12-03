@@ -1,0 +1,20 @@
+#python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+#Node.js
+node_modules/
+dist/
+build/
+
+#Environment variable and secrets
+.env
+.env.*
+
+#Editor andoperating system
+.vscode/
+.DS_Store
+Thumbs.db
+
